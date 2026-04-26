@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Врачи — стоматологическая клиника «Семейная стоматология»</title>
+    <meta
+      name="description"
+      content="Состав врачей: имплантолог, ортодонт, детский стоматолог, ортопед. Опыт, дипломы, внимательный приём в Москве."
+    />
+    <link rel="canonical" href="https://www.example-denta.ru/doctors.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&subset=cyrillic&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo__name">Семейная стоматология</span>
+          <span class="logo__tag">частная клиника · Москва</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services/implantatsiya.html">Услуги</a></li>
+            <li><a href="doctors.html" aria-current="page">Врачи</a></li>
+            <li><a href="prices.html">Прайс и акции</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <div class="header-actions">
+            <a class="header-phone" href="tel:+74991234567">+7 (499) 123-45-67</a>
+            <a class="btn btn--primary" href="contacts.html#zapis">Записаться</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="page-hero">
+        <div class="page-hero__inner">
+          <nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Главная</a> / Врачи</nav>
+          <h1>Наши врачи</h1>
+          <p class="mb-0" style="color: var(--color-text-muted); max-width: 60ch; margin: 0">
+            Каждый специалист ведёт приём в соответствии с клиническими рекомендациями. Дипломы и сертификаты — на ресепшене, по
+            запросу.
+          </p>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="team">
+        <div class="section__inner">
+          <h2 class="sr-only" id="team">Список врачей</h2>
+          <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr))">
+            <div class="card doctor-card" style="text-align: left">
+              <div class="doctor-card__avatar" style="margin-left: 0" aria-hidden="true">👨‍⚕️</div>
+              <h3>Морозов Алексей Викторович</h3>
+              <p class="doctor-card__role">Главный врач, хирург, имплантолог</p>
+              <p>
+                Стаж с 2010 года. Имплантация по шаблону, костная пластика, удаление зубов любой сложности. Сторонник спокойного
+                объяснения каждого этапа лечения.
+              </p>
+            </div>
+            <div class="card doctor-card" style="text-align: left">
+              <div class="doctor-card__avatar" style="margin-left: 0" aria-hidden="true">👩‍⚕️</div>
+              <h3>Козлова Елена Сергеевна</h3>
+              <p class="doctor-card__role">Врач-ортодонт</p>
+              <p>
+                Металлические и керамические брекеты, элайнеры, детский прикус. Составляет план лечения с учётом зубочелюстной
+                системы и пожеланий пациента.
+              </p>
+            </div>
+            <div class="card doctor-card" style="text-align: left">
+              <div class="doctor-card__avatar" style="margin-left: 0" aria-hidden="true">👩‍⚕️</div>
+              <h3>Соколова Мария Андреевна</h3>
+              <p class="doctor-card__role">Врач-стоматолог-терапевт, детский приём</p>
+              <p>
+                Лечение кариеса и пульпита, работа с детьми, герметизация фиссур, обучение родителей домашней гигиене. Работает с
+                микроскопом и увеличением.
+              </p>
+            </div>
+            <div class="card doctor-card" style="text-align: left">
+              <div class="doctor-card__avatar" style="margin-left: 0" aria-hidden="true">👨‍⚕️</div>
+              <h3>Лебедев Дмитрий Павлович</h3>
+              <p class="doctor-card__role">Врач-ортопед, эстетическая стоматология</p>
+              <p>
+                Коронки, виниры, мосты, съёмные протезы. Согласовывает эстетику с терапевтом и ортодонтом для согласованной улыбки.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--surface" style="padding-top: 0">
+        <div class="section__inner">
+          <div class="cta-band">
+            <div>
+              <h2>Запись к врачу</h2>
+              <p>Администратор подберёт удобное время и проконсультирует по подготовке к приёму.</p>
+            </div>
+            <a class="btn btn--primary" href="contacts.html#zapis">Записаться</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer__title">Клиника</p>
+          <p>Частная стоматологическая клиника «Семейная стоматология».</p>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <p>
+            <a href="tel:+74991234567">+7 (499) 123-45-67</a><br />
+            <a href="mailto:info@example-denta.ru">info@example-denta.ru</a>
+          </p>
+        </div>
+        <div>
+          <p class="footer__title">Навигация</p>
+          <ul class="footer__list">
+            <li><a href="prices.html">Прайс</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__bottom">© Семейная стоматология, 2025–2026</p>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

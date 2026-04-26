@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замените на продакшен-домен
+Sitemap: https://www.example-denta.ru/sitemap.xml

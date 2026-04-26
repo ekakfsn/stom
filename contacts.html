@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Контакты и запись — стоматологическая клиника в Москве</title>
+    <meta
+      name="description"
+      content="Адрес клиники в Москве, телефон, часы работы. Онлайн-запись на приём: форма и WhatsApp."
+    />
+    <link rel="canonical" href="https://www.example-denta.ru/contacts.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&subset=cyrillic&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Семейная стоматология",
+        "url": "https://www.example-denta.ru/contacts.html",
+        "telephone": "+7-499-123-45-67",
+        "email": "info@example-denta.ru",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Примерная, 10",
+          "addressLocality": "Москва",
+          "postalCode": "123456",
+          "addressCountry": "RU"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo__name">Семейная стоматология</span>
+          <span class="logo__tag">частная клиника · Москва</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services/implantatsiya.html">Услуги</a></li>
+            <li><a href="doctors.html">Врачи</a></li>
+            <li><a href="prices.html">Прайс и акции</a></li>
+            <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+          </ul>
+          <div class="header-actions">
+            <a class="header-phone" href="tel:+74991234567">+7 (499) 123-45-67</a>
+            <a class="btn btn--primary" href="contacts.html#zapis">Записаться</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="page-hero">
+        <div class="page-hero__inner">
+          <nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Главная</a> / Контакты</nav>
+          <h1>Контакты</h1>
+          <p class="mb-0" style="color: var(--color-text-muted); max-width: 60ch; margin: 0">
+            Звоните в рабочие часы или оставьте заявку — ответим и подберём время приёма.
+          </p>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="info">
+        <div class="section__inner">
+          <div class="split split--2">
+            <div class="contacts-block" id="info">
+              <h2>Как нас найти</h2>
+              <dl>
+                <dt>Адрес</dt>
+                <dd>г. Москва, ул. Примерная, 10 (вход с торца, 2 этаж)</dd>
+                <dt>Телефон</dt>
+                <dd><a href="tel:+74991234567">+7 (499) 123-45-67</a></dd>
+                <dt>Email</dt>
+                <dd><a href="mailto:info@example-denta.ru">info@example-denta.ru</a></dd>
+                <dt>Часы работы</dt>
+                <dd>
+                  пн–пт: 9:00–21:00<br />
+                  сб: 10:00–18:00<br />
+                  вс: выходной
+                </dd>
+                <dt>Parking / метро</dt>
+                <dd>15 мин пешком от ст. м. (замените на реальные данные)</dd>
+              </dl>
+            </div>
+            <div class="contacts-block" id="zapis">
+              <h2>Запись на приём</h2>
+              <p style="color: var(--color-text-muted); margin-top: 0">
+                Заполните поля и нажмите кнопку — откроется WhatsApp с готовым текстом заявки.
+              </p>
+              <!-- Номер WhatsApp клиники: только цифры (например 79991234567) -->
+              <form
+                class="form"
+                id="appointment-form"
+                data-whatsapp="79991234567"
+                novalidate
+              >
+                <div>
+                  <label for="name">Ваше имя</label>
+                  <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" />
+                </div>
+                <div>
+                  <label for="phone">Телефон</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" />
+                </div>
+                <div>
+                  <label for="service">Направление</label>
+                  <select id="service" name="service">
+                    <option value="">Выберите из списка</option>
+                    <option>Терапия / лечение кариеса</option>
+                    <option>Профгигиена</option>
+                    <option>Имплантация / хирургия</option>
+                    <option>Ортодонтия</option>
+                    <option>Детский приём</option>
+                    <option>Ортопедия / эстетика</option>
+                    <option>Консультация, не уверен(а)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="comment">Комментарий</label>
+                  <textarea id="comment" name="comment" placeholder="Удобное время, пожелания…"></textarea>
+                </div>
+                <p class="form__hint">Нажимая «Перейти в WhatsApp», вы соглашаетесь с обработкой данных для связи с клиникой.</p>
+                <button class="btn btn--primary" type="submit">Перейти в WhatsApp</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer__title">Клиника</p>
+          <p>Частная стоматологическая клиника «Семейная стоматология».</p>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <p>
+            <a href="tel:+74991234567">+7 (499) 123-45-67</a><br />
+            <a href="mailto:info@example-denta.ru">info@example-denta.ru</a>
+          </p>
+        </div>
+        <div>
+          <p class="footer__title">Навигация</p>
+          <ul class="footer__list">
+            <li><a href="prices.html">Прайс</a></li>
+            <li><a href="doctors.html">Врачи</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__bottom">© Семейная стоматология, 2025–2026</p>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

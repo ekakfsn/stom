@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Прайс-лист и акции — стоматология в Москве</title>
+    <meta
+      name="description"
+      content="Стоимость стоматологических услуг: терапия, гигиена, хирургия, ортодонтия, имплантация. Акции и специальные предложения."
+    />
+    <link rel="canonical" href="https://www.example-denta.ru/prices.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&subset=cyrillic&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo__name">Семейная стоматология</span>
+          <span class="logo__tag">частная клиника · Москва</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services/implantatsiya.html">Услуги</a></li>
+            <li><a href="doctors.html">Врачи</a></li>
+            <li><a href="prices.html" aria-current="page">Прайс и акции</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <div class="header-actions">
+            <a class="header-phone" href="tel:+74991234567">+7 (499) 123-45-67</a>
+            <a class="btn btn--primary" href="contacts.html#zapis">Записаться</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="page-hero">
+        <div class="page-hero__inner">
+          <nav class="breadcrumbs" aria-label="Навигация"><a href="index.html">Главная</a> / Прайс и акции</nav>
+          <h1>Прайс-лист и акции</h1>
+          <p class="mb-0" style="color: var(--color-text-muted); max-width: 65ch; margin: 0">
+            Цифры ориентировочные — итоговая смета после осмотра. Уточняйте актуальные цены и рассрочку у администратора.
+          </p>
+        </div>
+      </div>
+
+      <section class="section section--surface" aria-labelledby="akcii">
+        <div class="section__inner">
+          <div class="section__head">
+            <h2 class="section__kicker" style="color: var(--color-primary)">Акции</h2>
+            <p id="akcii" class="section__intro" style="font-size: 1.1rem; color: var(--color-text)">
+              Условия могут меняться — спросите, что действует в месяц вашего визита.
+            </p>
+          </div>
+          <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr))">
+            <div class="promo">
+              <h3 class="promo__title">Консультация — 0 ₽</h3>
+              <p class="promo__desc">Первичный осмотр с планом лечения при согласии на план-лечения от 30 000 ₽.</p>
+            </div>
+            <div class="promo">
+              <h3 class="promo__title">Семейный визит −10%</h3>
+              <p class="promo__desc">Скидка на терапевтические манипуляции при визите двух членов семьи в один день.</p>
+            </div>
+            <div class="promo">
+              <h3 class="promo__title">Профгигиена</h3>
+              <p class="promo__desc">Сезонные пакеты Air Flow + ультразвук — уточняйте в клинике.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="prices-therapy">
+        <div class="section__inner">
+          <h2 id="prices-therapy">Терапия и гигиена</h2>
+          <p class="section__intro" style="margin-bottom: 1rem">Популярные позиции, ₽</p>
+          <div class="table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Услуга</th>
+                  <th>Цена</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Консультация терапевта</td>
+                  <td class="price">от 800</td>
+                </tr>
+                <tr>
+                  <td>Лечение кариеса (1 поверхность)</td>
+                  <td class="price">от 4 500</td>
+                </tr>
+                <tr>
+                  <td>Эндодонтическое лечение 1 канала</td>
+                  <td class="price">от 5 000</td>
+                </tr>
+                <tr>
+                  <td>Профессиональная гигиена (2 челюсти)</td>
+                  <td class="price">от 6 000</td>
+                </tr>
+                <tr>
+                  <td>Air Flow (одна сессия)</td>
+                  <td class="price">от 3 500</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--surface" aria-labelledby="prices-ortho">
+        <div class="section__inner">
+          <h2 id="prices-ortho">Ортодонтия</h2>
+          <p class="section__intro" style="margin-bottom: 1rem">План и стоимость — после диагностики, ₽</p>
+          <div class="table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Услуга</th>
+                  <th>Цена</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Диагностика, фото, скан</td>
+                  <td class="price">от 5 000</td>
+                </tr>
+                <tr>
+                  <td>Металлические брекеты (1 челюсть)</td>
+                  <td class="price">от 35 000</td>
+                </tr>
+                <tr>
+                  <td>Элайнеры (пакет, ориентир)</td>
+                  <td class="price">от 180 000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="prices-implant">
+        <div class="section__inner">
+          <h2 id="prices-implant">Имплантация и хирургия</h2>
+          <p class="section__intro" style="margin-bottom: 1rem">Комплексы «под ключ» рассчитываются индивидуально, ₽</p>
+          <div class="table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Услуга</th>
+                  <th>Цена</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Удаление зуба простое</td>
+                  <td class="price">от 3 000</td>
+                </tr>
+                <tr>
+                  <td>Имплант (система премиум, работа+материал)</td>
+                  <td class="price">от 45 000</td>
+                </tr>
+                <tr>
+                  <td>Костная пластика (ориентир)</td>
+                  <td class="price">от 25 000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="section__inner">
+          <div class="cta-band">
+            <div>
+              <h2>Нужна смета?</h2>
+              <p>Запишитесь на осмотр — врач составит план и озвучит точные суммы.</p>
+            </div>
+            <a class="btn btn--primary" href="contacts.html#zapis">Записаться</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer__title">Клиника</p>
+          <p>Частная стоматологическая клиника «Семейная стоматология».</p>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <p>
+            <a href="tel:+74991234567">+7 (499) 123-45-67</a><br />
+            <a href="mailto:info@example-denta.ru">info@example-denta.ru</a>
+          </p>
+        </div>
+        <div>
+          <p class="footer__title">Навигация</p>
+          <ul class="footer__list">
+            <li><a href="doctors.html">Врачи</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__bottom">© Семейная стоматология, 2025–2026</p>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
